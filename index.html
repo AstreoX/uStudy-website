@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>uStudy — AI 驱动的个人学习助手</title>
+  <meta name="description" content="uStudy 将 AI 对话、知识图谱与个性化记忆融为一体，让 AI 成为您的专属学习伙伴。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Aurora Background -->
+<div class="aurora" aria-hidden="true">
+  <div class="aurora-blob aurora-blob--1"></div>
+  <div class="aurora-blob aurora-blob--2"></div>
+  <div class="aurora-blob aurora-blob--3"></div>
+  <div class="aurora-blob aurora-blob--4"></div>
+  <div class="aurora-blob aurora-blob--5"></div>
+</div>
+
+<!-- ========== 1. Navigation ========== -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo"><span class="logo-u">u</span>Study</a>
+    <div class="nav-links">
+      <a href="#features">功能特性</a>
+      <a href="#memory">记忆系统</a>
+      <a href="#graph">知识图谱</a>
+      <a href="#security">安全隐私</a>
+      <a href="#download" class="nav-cta">免费下载</a>
+    </div>
+    <button class="hamburger" aria-label="菜单">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ========== 2. Hero ========== -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="hero-badge-dot"></span>
+          v1.2.4 Alpha · 现已开放测试
+        </div>
+        <h1 class="reveal reveal-delay-1">
+          <span class="gradient-text">学习一切</span>
+        </h1>
+        <p class="hero-subtitle reveal reveal-delay-2">
+          让 AI 构建专属于你的学习系统
+        </p>
+        <div class="hero-ctas reveal reveal-delay-3">
+          <a href="#download" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            立即免费下载
+          </a>
+          <a href="#features" class="btn btn-ghost">探索功能 →</a>
+        </div>
+        <div class="hero-steps reveal reveal-delay-4">
+          <div class="hero-step">
+            <span class="hero-step-title">从一个问题开始</span>
+            <span class="hero-step-desc">自动生成学习空间</span>
+          </div>
+          <div class="hero-step">
+            <span class="hero-step-title">生成完整知识图谱</span>
+            <span class="hero-step-desc">建立清晰学习路径</span>
+          </div>
+          <div class="hero-step">
+            <span class="hero-step-title">持续记录学习过程</span>
+            <span class="hero-step-desc">让理解真正沉淀</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phone Mockup -->
+      <div class="hero-visual reveal reveal-delay-2">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img class="phone-screen-img" src="assets/images/home_mockup.png" alt="uStudy 应用界面">
+        </div>
+
+        <!-- Floating Pills -->
+        <div class="floating-pill floating-pill--1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0052cc" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          结构图谱
+        </div>
+        <div class="floating-pill floating-pill--2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6554c0" stroke-width="2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          动态路径
+        </div>
+        <div class="floating-pill floating-pill--3">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00875a" stroke-width="2" stroke-linecap="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          长期记忆
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 3. Features ========== -->
+<section id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">核心功能</p>
+      <h2 class="section-title">为您的学习量身打造</h2>
+      <p class="section-subtitle">六大核心功能模块，覆盖从知识获取到长期记忆的完整学习链路。</p>
+    </div>
+
+    <div class="features-grid">
+      <!-- Card 1 -->
+      <div class="card feature-card reveal reveal-delay-1">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        </div>
+        <h3>AI 学习空间</h3>
+        <p>按学科创建独立学习空间，每个空间拥有专属的对话上下文和记忆库，让 AI 深度理解您的学科需求。</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card feature-card reveal reveal-delay-2">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.5"/><circle cx="18.5" cy="8" r="1.5"/><circle cx="18.5" cy="16" r="1.5"/><circle cx="12" cy="20" r="1.5"/><circle cx="5.5" cy="16" r="1.5"/><circle cx="5.5" cy="8" r="1.5"/><line x1="12" y1="7" x2="12" y2="5.5"/><line x1="15" y1="10" x2="17" y2="9"/><line x1="15" y1="14" x2="17" y2="15"/><line x1="12" y1="17" x2="12" y2="18.5"/><line x1="9" y1="14" x2="7" y2="15"/><line x1="9" y1="10" x2="7" y2="9"/></svg>
+        </div>
+        <h3>知识图谱</h3>
+        <p>可视化呈现知识点之间的关联，直观展示掌握程度，发现学习薄弱环节，规划高效学习路径。</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card feature-card reveal reveal-delay-3">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>三层记忆系统</h3>
+        <p>原始对话、约束卡片、日记摘要三层架构，从短期到长期渐进式记忆，确保知识永不遗忘。</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card feature-card reveal reveal-delay-1">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>双模对话</h3>
+        <p>深度对话模式用于复杂学科问题探讨，快速问答模式用于即时查询，智能路由自动匹配最佳模式。</p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card feature-card reveal reveal-delay-2">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3>AI 出题</h3>
+        <p>基于学习内容与知识图谱自动生成个性化测验题目，精准检测知识盲区，巩固学习成果。</p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card feature-card reveal reveal-delay-3">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+        </div>
+        <h3>LaTeX 渲染</h3>
+        <p>完美支持数学公式的输入与渲染，STEM 学科无障碍学习，让复杂公式变得清晰易读。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 3.5 Showcase (Scroll-Driven 3D) ========== -->
+<section id="showcase" class="showcase-section">
+  <div class="showcase-header">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">产品展示</p>
+        <h2 class="section-title">探索 <span class="gradient-text">uStudy</span> 的每一面</h2>
+        <p class="section-subtitle">滚动浏览，感受 AI 学习助手的全方位能力。</p>
+      </div>
+    </div>
+  </div>
+  <div class="showcase-track">
+    <div class="showcase-viewport">
+
+      <!-- Glow behind phone -->
+      <div class="showcase-glow" aria-hidden="true"></div>
+
+      <!-- 3 Phone Elements -->
+      <div class="showcase-phone showcase-phone--main">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img class="phone-screen-img" src="assets/images/home_mockup.png" alt="uStudy">
+        </div>
+      </div>
+      <div class="showcase-phone showcase-phone--left">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img class="phone-screen-img" src="assets/images/home_mockup.png" alt="uStudy">
+        </div>
+      </div>
+      <div class="showcase-phone showcase-phone--right">
+        <div class="phone-mockup">
+          <div class="phone-notch"></div>
+          <img class="phone-screen-img" src="assets/images/home_mockup.png" alt="uStudy">
+        </div>
+      </div>
+
+      <!-- Step Text Overlays -->
+      <div class="showcase-text" data-step="0">
+        <span class="showcase-step-num">01</span>
+        <h3>发现学习新方式</h3>
+        <p>从一个简单的问题开始你的探索</p>
+      </div>
+      <div class="showcase-text" data-step="1">
+        <span class="showcase-step-num">02</span>
+        <h3>智能学习空间</h3>
+        <p>AI 为每个学科创建独立空间</p>
+      </div>
+      <div class="showcase-text" data-step="2">
+        <span class="showcase-step-num">03</span>
+        <h3>深度对话</h3>
+        <p>与 AI 进行专业的学科讨论</p>
+      </div>
+      <div class="showcase-text" data-step="3">
+        <span class="showcase-step-num">04</span>
+        <h3>知识整合</h3>
+        <p>自动整理你的学习内容</p>
+      </div>
+      <div class="showcase-text" data-step="4">
+        <span class="showcase-step-num">05</span>
+        <h3>三大核心引擎</h3>
+        <p>图谱 · 记忆 · 路径 协同工作</p>
+      </div>
+      <div class="showcase-text" data-step="5">
+        <span class="showcase-step-num">06</span>
+        <h3>知识图谱</h3>
+        <p>可视化你的知识网络</p>
+      </div>
+      <div class="showcase-text" data-step="6">
+        <span class="showcase-step-num">07</span>
+        <h3>长期记忆</h3>
+        <p>AI 永远记住你的学习历程</p>
+      </div>
+      <div class="showcase-text" data-step="7">
+        <span class="showcase-step-num">08</span>
+        <h3>AI 出题</h3>
+        <p>精准检测知识盲区</p>
+      </div>
+      <div class="showcase-text" data-step="8">
+        <span class="showcase-step-num">09</span>
+        <h3>LaTeX 支持</h3>
+        <p>STEM 学科无障碍学习</p>
+      </div>
+      <div class="showcase-text" data-step="9">
+        <span class="showcase-step-num">10</span>
+        <h3>开始你的旅程</h3>
+        <p>立即下载，体验未来学习方式</p>
+      </div>
+
+      <!-- Step Dots -->
+      <div class="showcase-dots">
+        <div class="showcase-dot" data-dot="0"></div>
+        <div class="showcase-dot" data-dot="1"></div>
+        <div class="showcase-dot" data-dot="2"></div>
+        <div class="showcase-dot" data-dot="3"></div>
+        <div class="showcase-dot" data-dot="4"></div>
+        <div class="showcase-dot" data-dot="5"></div>
+        <div class="showcase-dot" data-dot="6"></div>
+        <div class="showcase-dot" data-dot="7"></div>
+        <div class="showcase-dot" data-dot="8"></div>
+        <div class="showcase-dot" data-dot="9"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 4. Memory System ========== -->
+<section id="memory">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">记忆架构</p>
+      <h2 class="section-title">三层记忆系统 <span class="gradient-text">永不遗忘</span></h2>
+      <p class="section-subtitle">借鉴人类记忆模型，构建从短期到长期的渐进式 AI 记忆架构。</p>
+    </div>
+
+    <div class="memory-grid">
+      <!-- Tier 1 -->
+      <div class="card memory-card memory-card--primary reveal reveal-delay-1">
+        <span class="memory-watermark">01</span>
+        <span class="memory-badge memory-badge--primary">Layer 1</span>
+        <h3>原始对话层</h3>
+        <p>完整保留每一次对话记录，通过向量语义检索快速定位相关上下文。</p>
+        <div class="memory-features">
+          <div class="memory-feature">
+            <svg class="check-primary" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            向量语义检索
+          </div>
+          <div class="memory-feature">
+            <svg class="check-primary" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            全文关键词搜索
+          </div>
+          <div class="memory-feature">
+            <svg class="check-primary" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            上下文关联分析
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier 2 -->
+      <div class="card memory-card memory-card--accent reveal reveal-delay-2">
+        <span class="memory-watermark">02</span>
+        <span class="memory-badge memory-badge--accent">Layer 2</span>
+        <h3>约束卡片层</h3>
+        <p>提取对话中的关键规则与约束，形成结构化知识卡片，精确匹配学习需求。</p>
+        <div class="memory-features">
+          <div class="memory-feature">
+            <svg class="check-accent" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            逻辑规则匹配
+          </div>
+          <div class="memory-feature">
+            <svg class="check-accent" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            结构化知识提取
+          </div>
+          <div class="memory-feature">
+            <svg class="check-accent" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            优先级排序
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier 3 -->
+      <div class="card memory-card memory-card--secondary reveal reveal-delay-3">
+        <span class="memory-watermark">03</span>
+        <span class="memory-badge memory-badge--secondary">Layer 3</span>
+        <h3>日记摘要层</h3>
+        <p>AI 自动压缩和摘要长期学习内容，形成精炼的知识日志，高效利用有限上下文。</p>
+        <div class="memory-features">
+          <div class="memory-feature">
+            <svg class="check-secondary" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            AI 压缩摘要
+          </div>
+          <div class="memory-feature">
+            <svg class="check-secondary" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            时间线追溯
+          </div>
+          <div class="memory-feature">
+            <svg class="check-secondary" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            周期性自动归档
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 5. Knowledge Graph ========== -->
+<section id="graph" class="graph-section">
+  <div class="container">
+    <div class="graph-inner">
+      <div class="graph-text">
+        <p class="section-label reveal">知识图谱</p>
+        <h2 class="section-title reveal reveal-delay-1">可视化您的<br><span class="gradient-text">知识网络</span></h2>
+        <p class="reveal reveal-delay-2">直观呈现各知识点之间的关联关系，通过颜色编码展示掌握程度，助您精准定位薄弱环节。</p>
+
+        <div class="graph-features reveal reveal-delay-3">
+          <div class="graph-feature">
+            <div class="graph-feature-icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <div>
+              <h4>智能掌握度评估</h4>
+              <p>基于答题表现与对话分析自动计算</p>
+            </div>
+          </div>
+          <div class="graph-feature">
+            <div class="graph-feature-icon">
+              <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div>
+              <h4>关联关系发现</h4>
+              <p>自动发现跨学科知识点间的隐含联系</p>
+            </div>
+          </div>
+          <div class="graph-feature">
+            <div class="graph-feature-icon">
+              <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <div>
+              <h4>学习路径推荐</h4>
+              <p>基于图谱分析推荐最优学习顺序</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#download" class="btn btn-primary reveal reveal-delay-4">立即体验</a>
+      </div>
+
+      <!-- SVG Graph -->
+      <div class="graph-visual reveal reveal-delay-2">
+        <svg class="knowledge-graph-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="知识图谱：高等数学及相关知识点掌握程度">
+          <!-- Connections -->
+          <line class="graph-connection" x1="200" y1="200" x2="200" y2="70" stroke="rgba(0,82,204,0.3)" stroke-width="2"/>
+          <line class="graph-connection" x1="200" y1="200" x2="320" y2="120" stroke="rgba(34,197,94,0.3)" stroke-width="2"/>
+          <line class="graph-connection" x1="200" y1="200" x2="330" y2="260" stroke="rgba(34,197,94,0.3)" stroke-width="2"/>
+          <line class="graph-connection" x1="200" y1="200" x2="200" y2="340" stroke="rgba(234,179,8,0.3)" stroke-width="2"/>
+          <line class="graph-connection" x1="200" y1="200" x2="80" y2="280" stroke="rgba(239,68,68,0.3)" stroke-width="2"/>
+          <line class="graph-connection" x1="200" y1="200" x2="70" y2="140" stroke="rgba(239,68,68,0.3)" stroke-width="2"/>
+
+          <!-- Central Node -->
+          <g>
+            <circle cx="200" cy="200" r="40" fill="#0f1d32" stroke="var(--accent-primary)" stroke-width="2"/>
+            <text x="200" y="196" text-anchor="middle" fill="#fff" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700">高等数学</text>
+            <text x="200" y="212" text-anchor="middle" fill="#a3b3c9" font-size="10">核心课程</text>
+          </g>
+
+          <!-- Satellite: 微积分 87 (green) -->
+          <g>
+            <circle cx="200" cy="70" r="28" fill="#0f1d32" stroke="#22C55E" stroke-width="2"/>
+            <text x="200" y="66" text-anchor="middle" fill="#fff" font-size="11" font-weight="600">微积分</text>
+            <text x="200" y="80" text-anchor="middle" fill="#22C55E" font-size="10" font-weight="700">87%</text>
+          </g>
+
+          <!-- Satellite: 线性代数 91 (green) -->
+          <g>
+            <circle cx="320" cy="120" r="28" fill="#0f1d32" stroke="#22C55E" stroke-width="2"/>
+            <text x="320" y="116" text-anchor="middle" fill="#fff" font-size="11" font-weight="600">线性代数</text>
+            <text x="320" y="130" text-anchor="middle" fill="#22C55E" font-size="10" font-weight="700">91%</text>
+          </g>
+
+          <!-- Satellite: 概率论 68 (yellow) -->
+          <g>
+            <circle cx="330" cy="260" r="28" fill="#0f1d32" stroke="#EAB308" stroke-width="2"/>
+            <text x="330" y="256" text-anchor="middle" fill="#fff" font-size="11" font-weight="600">概率论</text>
+            <text x="330" y="270" text-anchor="middle" fill="#EAB308" font-size="10" font-weight="700">68%</text>
+          </g>
+
+          <!-- Satellite: 极限 73 (yellow) -->
+          <g>
+            <circle cx="200" cy="340" r="28" fill="#0f1d32" stroke="#EAB308" stroke-width="2"/>
+            <text x="200" y="336" text-anchor="middle" fill="#fff" font-size="11" font-weight="600">极限</text>
+            <text x="200" y="350" text-anchor="middle" fill="#EAB308" font-size="10" font-weight="700">73%</text>
+          </g>
+
+          <!-- Satellite: 导数 45 (red) -->
+          <g>
+            <circle cx="80" cy="280" r="28" fill="#0f1d32" stroke="#EF4444" stroke-width="2"/>
+            <text x="80" y="276" text-anchor="middle" fill="#fff" font-size="11" font-weight="600">导数</text>
+            <text x="80" y="290" text-anchor="middle" fill="#EF4444" font-size="10" font-weight="700">45%</text>
+          </g>
+
+          <!-- Satellite: 积分 38 (red) -->
+          <g>
+            <circle cx="70" cy="140" r="28" fill="#0f1d32" stroke="#EF4444" stroke-width="2"/>
+            <text x="70" y="136" text-anchor="middle" fill="#fff" font-size="11" font-weight="600">积分</text>
+            <text x="70" y="150" text-anchor="middle" fill="#EF4444" font-size="10" font-weight="700">38%</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 6. Security / Trust ========== -->
+<section id="security">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">安全与隐私</p>
+      <h2 class="section-title">您的数据 <span class="gradient-text">安全无忧</span></h2>
+      <p class="section-subtitle">从架构设计到运行时保护，全方位守护您的学习数据。</p>
+    </div>
+
+    <div class="trust-grid">
+      <div class="card trust-card reveal reveal-delay-1">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </div>
+        <h3>端对端加密</h3>
+        <p>所有对话与学习数据在传输和存储过程中全程加密，确保隐私不被窃取。</p>
+      </div>
+
+      <div class="card trust-card reveal reveal-delay-2">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>隐私优先设计</h3>
+        <p>隐私保护融入产品设计核心，默认最小化数据收集，绝不用于广告推送。</p>
+      </div>
+
+      <div class="card trust-card reveal reveal-delay-3">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>数据主权</h3>
+        <p>您的数据完全归您所有，支持一键导出和彻底删除，完全掌控数据生命周期。</p>
+      </div>
+
+      <div class="card trust-card reveal reveal-delay-4">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <h3>最小权限原则</h3>
+        <p>仅请求必要的系统权限，透明展示数据用途，让您对每项授权心中有数。</p>
+      </div>
+    </div>
+
+    <div class="trust-legal reveal">
+      符合 PIPL 数据保护法规 · 无广告追踪 · 开放隐私政策
+    </div>
+  </div>
+</section>
+
+<!-- ========== 7. Download CTA ========== -->
+<section id="download" class="download-section">
+  <div class="container">
+    <div class="download-card reveal">
+      <div class="download-inner">
+        <div class="download-text">
+          <p class="section-label">开始使用</p>
+          <h2>开启您的<br><span class="gradient-text">智能学习之旅</span></h2>
+          <p>加入数千名学生的行列，让 AI 助力您的学业。现在免费下载，体验未来的学习方式。</p>
+
+          <div class="tier-pills">
+            <span class="tier-pill tier-pill--active">FREE</span>
+            <span class="tier-pill">BASIC</span>
+            <span class="tier-pill">PREMIUM</span>
+            <span class="tier-pill">ALPHA</span>
+          </div>
+
+          <div class="download-buttons">
+            <a href="#" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7 7 7-7"/></svg>
+              App Store 下载
+            </a>
+            <a href="#" class="btn btn-ghost">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h.01"/><path d="M17 7h.01"/><path d="M7 17h.01"/><path d="M17 17h.01"/><path d="M7 12h10"/><path d="M12 7v10"/></svg>
+              扫码下载
+            </a>
+          </div>
+
+          <div class="download-proof">
+            <div class="download-proof-item">
+              <span class="download-proof-value">10,000+</span>
+              <span class="download-proof-label">活跃学习者</span>
+            </div>
+            <div class="download-proof-item">
+              <span class="download-proof-value">50+</span>
+              <span class="download-proof-label">覆盖学科</span>
+            </div>
+            <div class="download-proof-item">
+              <span class="download-proof-value">v1.2.4</span>
+              <span class="download-proof-label">持续更新</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="download-visual">
+          <div class="qr-frame">
+            <div class="qr-placeholder">
+              <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h.01"/><path d="M17 7h.01"/><path d="M7 17h.01"/><path d="M17 17h.01"/><path d="M7 12h10"/><path d="M12 7v10"/></svg>
+              扫码下载 uStudy
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 8. Footer ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="nav-logo"><span class="logo-u">u</span>Study</div>
+        <p>AI 驱动的个人学习助手，让每一次学习都更高效、更智能。</p>
+        <div class="footer-social">
+          <a href="#" aria-label="WeChat">
+            <svg viewBox="0 0 24 24"><path d="M8.5 11a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm5 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM9 16.5c-3.5 0-6.5-2.2-6.5-5S5.5 6.5 9 6.5s6.5 2.2 6.5 5c0 1-.3 1.9-.9 2.7l.4 2.3-2.5-1.2c-.9.4-2.2.7-3.5.7zm8.5-3a4.5 4.5 0 0 0-.3-1.5c1.8.2 3.3 1.5 3.3 3.5 0 1-.3 1.8-.8 2.5l.3 1.8-2-.9c-.7.3-1.5.6-2.5.6-.5 0-1-.1-1.5-.2 1.7-.8 3-2.3 3.5-4z"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- 产品 -->
+      <div class="footer-column">
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#features">功能特性</a></li>
+          <li><a href="#memory">记忆系统</a></li>
+          <li><a href="#graph">知识图谱</a></li>
+          <li><a href="#download">下载应用</a></li>
+        </ul>
+      </div>
+
+      <!-- 支持 -->
+      <div class="footer-column">
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#">帮助中心</a></li>
+          <li><a href="#">使用指南</a></li>
+          <li><a href="#">联系我们</a></li>
+          <li><a href="#">反馈建议</a></li>
+        </ul>
+      </div>
+
+      <!-- 法律 -->
+      <div class="footer-column">
+        <h4>法律</h4>
+        <ul>
+          <li><a href="#">隐私政策</a></li>
+          <li><a href="#">服务条款</a></li>
+          <li><a href="#">Cookie 政策</a></li>
+          <li><a href="#">数据安全</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 uStudy. 保留所有权利。</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
