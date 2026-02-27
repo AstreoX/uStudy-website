@@ -41,7 +41,7 @@
 </nav>
 
 <!-- ========== 2. Hero ========== -->
-<section class="hero" id="hero">
+<section class="hero snap-section" id="hero">
   <div class="container">
     <div class="hero-inner">
       <div class="hero-content">
@@ -104,68 +104,186 @@
 </section>
 
 <!-- ========== 3. Features ========== -->
-<section id="features">
+<section id="features" class="snap-section">
   <div class="container">
     <div class="section-header reveal">
       <p class="section-label">核心功能</p>
       <h2 class="section-title">为您的学习量身打造</h2>
-      <p class="section-subtitle">六大核心功能模块，覆盖从知识获取到长期记忆的完整学习链路。</p>
+      <p class="section-subtitle">22 种学习引擎，全程驱动</p>
     </div>
 
     <div class="features-grid">
-      <!-- Card 1 -->
-      <div class="card feature-card reveal reveal-delay-1">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <article class="card feature-card feature-card--dialog reveal reveal-delay-1">
+        <div class="feature-corner-badge" aria-hidden="true">22</div>
+        <p class="feature-eyebrow">学习空间对话引擎</p>
+        <h3>强大的学习空间对话模式</h3>
+        <div class="feature-metric" aria-label="22 个学习工具">
+          <span class="feature-metric-number">22</span>
+          <span class="feature-metric-label">个学习工具</span>
         </div>
-        <h3>AI 学习空间</h3>
-        <p>按学科创建独立学习空间，每个空间拥有专属的对话上下文和记忆库，让 AI 深度理解您的学科需求。</p>
-      </div>
+        <p>每一次对话都会自动联动工具链，把“理解-练习-检测-巩固”自然串成完整学习闭环。</p>
+        <div class="tool-chips" aria-label="工具示例">
+          <span class="tool-chip">资料拆解</span>
+          <span class="tool-chip">要点提炼</span>
+          <span class="tool-chip">错题归因</span>
+          <span class="tool-chip">自测出题</span>
+          <span class="tool-chip">记忆卡片</span>
+          <span class="tool-chip">知识串联</span>
+          <span class="tool-chip">复习计划</span>
+          <span class="tool-chip">学习报告</span>
+          <span class="tool-chip tool-chip--more">+ 14 more</span>
+        </div>
+      </article>
 
-      <!-- Card 2 -->
-      <div class="card feature-card reveal reveal-delay-2">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="4" r="1.5"/><circle cx="18.5" cy="8" r="1.5"/><circle cx="18.5" cy="16" r="1.5"/><circle cx="12" cy="20" r="1.5"/><circle cx="5.5" cy="16" r="1.5"/><circle cx="5.5" cy="8" r="1.5"/><line x1="12" y1="7" x2="12" y2="5.5"/><line x1="15" y1="10" x2="17" y2="9"/><line x1="15" y1="14" x2="17" y2="15"/><line x1="12" y1="17" x2="12" y2="18.5"/><line x1="9" y1="14" x2="7" y2="15"/><line x1="9" y1="10" x2="7" y2="9"/></svg>
-        </div>
-        <h3>知识图谱</h3>
-        <p>可视化呈现知识点之间的关联，直观展示掌握程度，发现学习薄弱环节，规划高效学习路径。</p>
-      </div>
+      <article class="card feature-card feature-card--graph reveal reveal-delay-2">
+        <h3 class="feature-graph-title">
+          <span class="feature-graph-line">创建学习空间</span>
+          <span class="feature-graph-line feature-graph-line--next">自动生成学习图谱</span>
+        </h3>
+        <p class="feature-graph-desc">对话内容持续沉淀为结构化图谱，快速看见薄弱点，<br>并生成可执行的学习路径。</p>
+        <ul class="feature-points feature-points--graph">
+          <li>自动归类</li>
+          <li>关联知识点</li>
+          <li>补弱路径</li>
+        </ul>
+        <div class="feature-graph-mini" aria-hidden="true">
+          <svg viewBox="0 0 220 120" role="presentation">
+            <line class="feature-graph-link" x1="52" y1="74" x2="111" y2="56"></line>
+            <line class="feature-graph-link" x1="111" y1="56" x2="170" y2="74"></line>
 
-      <!-- Card 3 -->
-      <div class="card feature-card reveal reveal-delay-3">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-        </div>
-        <h3>三层记忆系统</h3>
-        <p>原始对话、约束卡片、日记摘要三层架构，从短期到长期渐进式记忆，确保知识永不遗忘。</p>
-      </div>
+            <line class="feature-graph-link" x1="52" y1="74" x2="24" y2="56"></line>
+            <line class="feature-graph-link" x1="52" y1="74" x2="24" y2="92"></line>
+            <line class="feature-graph-link" x1="111" y1="56" x2="88" y2="30"></line>
+            <line class="feature-graph-link" x1="111" y1="56" x2="111" y2="24"></line>
+            <line class="feature-graph-link" x1="111" y1="56" x2="134" y2="82"></line>
+            <line class="feature-graph-link" x1="170" y1="74" x2="198" y2="56"></line>
+            <line class="feature-graph-link" x1="170" y1="74" x2="198" y2="92"></line>
 
-      <!-- Card 4 -->
-      <div class="card feature-card reveal reveal-delay-1">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        </div>
-        <h3>双模对话</h3>
-        <p>深度对话模式用于复杂学科问题探讨，快速问答模式用于即时查询，智能路由自动匹配最佳模式。</p>
-      </div>
+            <circle class="feature-graph-node feature-graph-node--primary" cx="52" cy="74" r="8.5" style="animation-delay:0s"></circle>
+            <circle class="feature-graph-node feature-graph-node--primary" cx="111" cy="56" r="8.5" style="animation-delay:0.35s"></circle>
+            <circle class="feature-graph-node feature-graph-node--primary" cx="170" cy="74" r="8.5" style="animation-delay:0.7s"></circle>
 
-      <!-- Card 5 -->
-      <div class="card feature-card reveal reveal-delay-2">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            <circle class="feature-graph-node feature-graph-node--secondary" cx="24" cy="56" r="4.8" style="animation-delay:0.2s"></circle>
+            <circle class="feature-graph-node feature-graph-node--secondary" cx="24" cy="92" r="4.8" style="animation-delay:0.9s"></circle>
+            <circle class="feature-graph-node feature-graph-node--secondary" cx="88" cy="30" r="4.8" style="animation-delay:0.55s"></circle>
+            <circle class="feature-graph-node feature-graph-node--secondary" cx="111" cy="24" r="4.8" style="animation-delay:1s"></circle>
+            <circle class="feature-graph-node feature-graph-node--secondary" cx="134" cy="82" r="4.8" style="animation-delay:1.25s"></circle>
+            <circle class="feature-graph-node feature-graph-node--secondary" cx="198" cy="56" r="4.8" style="animation-delay:0.45s"></circle>
+            <circle class="feature-graph-node feature-graph-node--secondary" cx="198" cy="92" r="4.8" style="animation-delay:1.15s"></circle>
+          </svg>
         </div>
-        <h3>AI 出题</h3>
-        <p>基于学习内容与知识图谱自动生成个性化测验题目，精准检测知识盲区，巩固学习成果。</p>
-      </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-      <!-- Card 6 -->
-      <div class="card feature-card reveal reveal-delay-3">
-        <div class="feature-icon">
-          <svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+<!-- ========== 3.5 Pain-Solution ========== -->
+<section id="pain-solution" class="pain-section snap-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <p class="section-label">学习闭环</p>
+      <h2 class="section-title" data-ab-key="pain-title">你不是不努力，你是缺一套学习系统</h2>
+      <p class="section-subtitle" data-ab-key="pain-subtitle">uStudy 把学习变成可见、可测、可执行。</p>
+    </div>
+
+    <p class="pain-context reveal reveal-delay-1">会回答问题的 AI 很多，会带你学完的 AI 很少。</p>
+
+    <div class="pain-grid">
+      <article class="card pain-card reveal reveal-delay-1" tabindex="0" role="button" data-pain-card="学得很多，分数就是不涨">
+        <div class="pain-card-head">
+          <span class="pain-card-index">01</span>
+          <div class="pain-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 5h18"/><path d="M8 5v14"/><path d="M8 9h13"/><path d="M8 15h13"/><path d="M3 19h18"/></svg>
+          </div>
         </div>
-        <h3>LaTeX 渲染</h3>
-        <p>完美支持数学公式的输入与渲染，STEM 学科无障碍学习，让复杂公式变得清晰易读。</p>
+        <p class="pain-card-problem">学得很多，<br>分数就是不涨</p>
+        <h3>学习空间 + 知识图谱 + 学习路径</h3>
+        <p class="pain-card-solution">从目标到路径自动展开，下一步永远清楚。</p>
+      </article>
+
+      <article class="card pain-card reveal reveal-delay-2" tabindex="0" role="button" data-pain-card="看了很多，考点总抓不准">
+        <div class="pain-card-head">
+          <span class="pain-card-index">02</span>
+          <div class="pain-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 20V9"/><path d="M12 20V5"/><path d="M17 20v-7"/></svg>
+          </div>
+        </div>
+        <p class="pain-card-problem">看了很多，<br>考点总抓不准</p>
+        <h3>节点掌握度可视化 + 六维评估</h3>
+        <p class="pain-card-solution">不再靠感觉学习，哪里薄弱一眼可见。</p>
+      </article>
+
+      <article class="card pain-card reveal reveal-delay-3" tabindex="0" role="button" data-pain-card="复习很努力，一忙就断档">
+        <div class="pain-card-head">
+          <span class="pain-card-index">03</span>
+          <div class="pain-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M3 10h18"/><path d="M8 14h3"/><path d="M8 18h8"/></svg>
+          </div>
+        </div>
+        <p class="pain-card-problem">复习很努力，<br>一忙就断档</p>
+        <h3>复习事件 + 连续性追踪 + 日历热力</h3>
+        <p class="pain-card-solution">复习被系统推进，学习连续性不再中断。</p>
+      </article>
+
+      <article class="card pain-card reveal reveal-delay-2" tabindex="0" role="button" data-pain-card="刷题做很多，错因说不清">
+        <div class="pain-card-head">
+          <span class="pain-card-index">04</span>
+          <div class="pain-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+        </div>
+        <p class="pain-card-problem">刷题做很多，<br>错因说不清</p>
+        <h3>AI 出题 + AI 评估 + 强弱项建议</h3>
+        <p class="pain-card-solution">每轮练习都能定位问题，并给出提分下一步。</p>
+      </article>
+
+      <article class="card pain-card reveal reveal-delay-3" tabindex="0" role="button" data-pain-card="资料存很多，回答仍不贴题">
+        <div class="pain-card-head">
+          <span class="pain-card-index">05</span>
+          <div class="pain-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8"/><path d="M8 13h5"/><path d="M6 3v4"/><path d="M18 3v4"/></svg>
+          </div>
+        </div>
+        <p class="pain-card-problem">资料存很多，<br>回答仍不贴题</p>
+        <h3>文档/链接知识库 + 检索式回答</h3>
+        <p class="pain-card-solution">基于你的资料作答，减少跑题和空话。</p>
+      </article>
+
+      <article class="card pain-card reveal reveal-delay-4" tabindex="0" role="button" data-pain-card="计划列很多，行动总落不了地">
+        <div class="pain-card-head">
+          <span class="pain-card-index">06</span>
+          <div class="pain-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2v20"/><path d="M2 12h20"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+        </div>
+        <p class="pain-card-problem">计划列很多，<br>行动总落不了地</p>
+        <h3>AI 调用日历 + 行动拆解 + 到点提醒</h3>
+        <p class="pain-card-solution">今天该学什么、几点学，直接进入执行。</p>
+      </article>
+    </div>
+
+    <div class="pain-evidence reveal reveal-delay-4" aria-label="核心证据">
+      <div class="pain-evidence-item">
+        <span class="pain-evidence-value">可视化掌握度</span>
+        <span class="pain-evidence-desc">知识节点状态可见</span>
       </div>
+      <div class="pain-evidence-item">
+        <span class="pain-evidence-value">复习闭环</span>
+        <span class="pain-evidence-desc">事件驱动持续追踪</span>
+      </div>
+      <div class="pain-evidence-item">
+        <span class="pain-evidence-value">AI 评估反馈</span>
+        <span class="pain-evidence-desc">错因分析直达提分</span>
+      </div>
+    </div>
+
+    <div class="pain-ctas reveal reveal-delay-5">
+      <a href="#download" class="btn btn-primary" data-track="pain_cta_download" data-track-source="pain-download">
+        立即生成我的学习闭环
+      </a>
+      <a href="#showcase" class="btn btn-ghost" data-track="pain_cta_showcase" data-track-source="pain-showcase">
+        先看 60 秒闭环演示
+      </a>
     </div>
   </div>
 </section>
@@ -191,72 +309,52 @@
       <div class="showcase-phone showcase-phone--main">
         <div class="phone-mockup">
           <div class="phone-notch"></div>
-          <img class="phone-screen-img" src="assets/images/home_mockup.png" alt="uStudy">
+          <img class="phone-screen-img showcase-screen showcase-screen--main" src="assets/images/showcase-flow-1.png" alt="uStudy 使用流程主界面">
         </div>
       </div>
       <div class="showcase-phone showcase-phone--left">
         <div class="phone-mockup">
           <div class="phone-notch"></div>
-          <img class="phone-screen-img" src="assets/images/home_mockup.png" alt="uStudy">
+          <img class="phone-screen-img showcase-screen showcase-screen--left" src="assets/images/showcase-flow-1.png" alt="uStudy 上一步界面">
         </div>
       </div>
       <div class="showcase-phone showcase-phone--right">
         <div class="phone-mockup">
           <div class="phone-notch"></div>
-          <img class="phone-screen-img" src="assets/images/home_mockup.png" alt="uStudy">
+          <img class="phone-screen-img showcase-screen showcase-screen--right" src="assets/images/showcase-flow-2.png" alt="uStudy 下一步界面">
         </div>
       </div>
 
       <!-- Step Text Overlays -->
       <div class="showcase-text" data-step="0">
         <span class="showcase-step-num">01</span>
-        <h3>发现学习新方式</h3>
-        <p>从一个简单的问题开始你的探索</p>
+        <h3>创建学习空间</h3>
+        <p>从学科或目标出发，建立你的专属学习空间。</p>
       </div>
       <div class="showcase-text" data-step="1">
         <span class="showcase-step-num">02</span>
-        <h3>智能学习空间</h3>
-        <p>AI 为每个学科创建独立空间</p>
+        <h3>进入对话页并查看知识图谱</h3>
+        <p>系统自动关联该空间知识点，直观看到结构与薄弱点。</p>
       </div>
       <div class="showcase-text" data-step="2">
         <span class="showcase-step-num">03</span>
-        <h3>深度对话</h3>
-        <p>与 AI 进行专业的学科讨论</p>
+        <h3>进入主对话规划学习路径</h3>
+        <p>基于当前掌握度，逐步规划可执行的知识学习路径。</p>
       </div>
       <div class="showcase-text" data-step="3">
         <span class="showcase-step-num">04</span>
-        <h3>知识整合</h3>
-        <p>自动整理你的学习内容</p>
+        <h3>AI 系统按路径教学</h3>
+        <p>按路径拆分学习任务，形成系统化推进节奏。</p>
       </div>
       <div class="showcase-text" data-step="4">
         <span class="showcase-step-num">05</span>
-        <h3>三大核心引擎</h3>
-        <p>图谱 · 记忆 · 路径 协同工作</p>
+        <h3>AI 调用日历，帮你合理安排学习计划</h3>
+        <p>依据你的学习路径持续讲解、练习与反馈闭环。</p>
       </div>
       <div class="showcase-text" data-step="5">
         <span class="showcase-step-num">06</span>
-        <h3>知识图谱</h3>
-        <p>可视化你的知识网络</p>
-      </div>
-      <div class="showcase-text" data-step="6">
-        <span class="showcase-step-num">07</span>
-        <h3>长期记忆</h3>
-        <p>AI 永远记住你的学习历程</p>
-      </div>
-      <div class="showcase-text" data-step="7">
-        <span class="showcase-step-num">08</span>
-        <h3>AI 出题</h3>
-        <p>精准检测知识盲区</p>
-      </div>
-      <div class="showcase-text" data-step="8">
-        <span class="showcase-step-num">09</span>
-        <h3>LaTeX 支持</h3>
-        <p>STEM 学科无障碍学习</p>
-      </div>
-      <div class="showcase-text" data-step="9">
-        <span class="showcase-step-num">10</span>
-        <h3>开始你的旅程</h3>
-        <p>立即下载，体验未来学习方式</p>
+        <h3>定制化测试</h3>
+        <p>AI 自动生成阶段测验，作答后给出优缺点分析与下一步提分建议。</p>
       </div>
 
       <!-- Step Dots -->
@@ -267,17 +365,13 @@
         <div class="showcase-dot" data-dot="3"></div>
         <div class="showcase-dot" data-dot="4"></div>
         <div class="showcase-dot" data-dot="5"></div>
-        <div class="showcase-dot" data-dot="6"></div>
-        <div class="showcase-dot" data-dot="7"></div>
-        <div class="showcase-dot" data-dot="8"></div>
-        <div class="showcase-dot" data-dot="9"></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ========== 4. Memory System ========== -->
-<section id="memory">
+<section id="memory" class="snap-section">
   <div class="container">
     <div class="section-header reveal">
       <p class="section-label">记忆架构</p>
@@ -356,7 +450,7 @@
 </section>
 
 <!-- ========== 5. Knowledge Graph ========== -->
-<section id="graph" class="graph-section">
+<section id="graph" class="graph-section snap-section">
   <div class="container">
     <div class="graph-inner">
       <div class="graph-text">
@@ -394,7 +488,7 @@
           </div>
         </div>
 
-        <a href="#download" class="btn btn-primary reveal reveal-delay-4">立即体验</a>
+        <a href="#download" class="btn btn-primary reveal reveal-delay-4" data-track-source="graph-download">立即体验</a>
       </div>
 
       <!-- SVG Graph -->
@@ -463,7 +557,7 @@
 </section>
 
 <!-- ========== 6. Security / Trust ========== -->
-<section id="security">
+<section id="security" class="snap-section">
   <div class="container">
     <div class="section-header reveal">
       <p class="section-label">安全与隐私</p>
@@ -512,7 +606,7 @@
 </section>
 
 <!-- ========== 7. Download CTA ========== -->
-<section id="download" class="download-section">
+<section id="download" class="download-section snap-section">
   <div class="container">
     <div class="download-card reveal">
       <div class="download-inner">
@@ -529,11 +623,11 @@
           </div>
 
           <div class="download-buttons">
-            <a href="#" class="btn btn-primary">
+            <a href="#" class="btn btn-primary" data-track-source="download-appstore" data-track="download_action">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7 7 7-7"/></svg>
               App Store 下载
             </a>
-            <a href="#" class="btn btn-ghost">
+            <a href="#" class="btn btn-ghost" data-track-source="download-qr" data-track="download_action">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h.01"/><path d="M17 7h.01"/><path d="M7 17h.01"/><path d="M17 17h.01"/><path d="M7 12h10"/><path d="M12 7v10"/></svg>
               扫码下载
             </a>
@@ -591,6 +685,7 @@
         <h4>产品</h4>
         <ul>
           <li><a href="#features">功能特性</a></li>
+          <li><a href="#pain-solution">学习闭环</a></li>
           <li><a href="#memory">记忆系统</a></li>
           <li><a href="#graph">知识图谱</a></li>
           <li><a href="#download">下载应用</a></li>
